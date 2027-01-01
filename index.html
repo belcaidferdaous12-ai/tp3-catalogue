@@ -105,8 +105,7 @@
      total(){
       return this.panier.reduce((somme,p)=>somme +p.prix, 0);
      },
-     }
-      },  
+    },  
 
 methods: {
   reinitialiser(){
@@ -114,19 +113,18 @@ methods: {
      this.categorie= 'toutes';
      this.enStock=false ;
      this.tri='nom';
+  },
      ajouter(p){
       p.stock--;
       this.panier.push(p);
-     }
+     },
      vider(){
       for (const p of this.panier){
         p.stock++;
       }
       this.panier=[];
     },
-      
   },
-
 
  }).mount('#app');
 
